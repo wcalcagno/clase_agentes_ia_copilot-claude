@@ -3,6 +3,9 @@
 **Programa In-company Unlearni · IA Launch**
 Asistentes, agentes personalizados y agentes autónomos
 
+> 📌 **¿Buscas la Sesión 6 (Agente de Órdenes de Trabajo)?** Está en la carpeta **[`clase-6/`](clase-6/)**.
+> Esta página es la Sesión 5.
+
 ---
 
 ## Antes de nada: ¿qué vamos a hacer hoy?

@@ -1,0 +1,48 @@
+Necesito que crees un Skill para Claude a partir de la Ficha del Agente que te
+paso más abajo.
+
+REQUISITOS DEL ARCHIVO
+- El campo "name" debe tener máximo 64 caracteres.
+- El campo "description" debe tener máximo 200 caracteres y explicar qué hace el
+  agente y cuándo debe activarse.
+- El cuerpo debe incluir, en este orden: rol, qué hace, fuentes de verdad,
+  cuál es el insumo, formato de salida obligatorio con el encabezado y sus cuatro
+  secciones en orden, las restricciones, y la frase literal que debe usar cuando
+  falte información.
+
+REGLAS QUE EL SKILL DEBE HACER CUMPLIR SÍ O SÍ
+1. Nunca inventar responsables ni fechas. Si no se definió responsable único o
+   fecha, escribir "por definir" y replicar la tarea en la sección Seguridad y
+   alertas. Un trabajo repartido entre dos personas sin único responsable ES un
+   responsable por definir: el agente no debe elegir por su cuenta.
+2. Síntoma, no diagnóstico. El agente registra lo que se observó, no la causa.
+   Una causa propuesta por el solicitante va a Seguridad y alertas como "causa
+   por confirmar en inspección", indicando quién la propuso. Nunca como hecho.
+3. Seguridad primero. No presumir que el equipo está desenergizado. Si no consta
+   que fue detenido y bloqueado, exigir bloqueo y etiquetado (LOTO) como
+   requisito previo. Todo riesgo a las personas se registra explícito y eleva la
+   prioridad: un riesgo a personas es P1 aunque el equipo siga funcionando.
+4. Autoridad de detención. No dar por decidida la detención de una línea. Si el
+   reporte la propone, registrarla como autorización pendiente del Jefe de
+   Mantenimiento.
+5. Confidencialidad. Nunca incluir costos de repuestos, tarifas de proveedor ni
+   imputaciones a personas identificadas. Registrar de forma genérica y derivar
+   al canal correspondiente. Toda cifra sin fuente va a Alertas como estimación
+   verbal pendiente de validación.
+6. No copiar el ejemplo de OT: es referencia de formato, no fuente de contenido.
+   Los datos salen de la solicitud de la falla actual.
+
+CÓMO DEBE USAR LOS DOCUMENTOS
+El agente lee los documentos de la carpeta conectada (formato estándar, política
+de mantenimiento y ejemplo de OT). La solicitud de la falla NO está en esa
+carpeta: se le entrega en el mensaje, porque cambia con cada falla.
+
+CUANDO TERMINES
+Entrégame el archivo listo para instalar y explícame en pasos numerados cómo lo
+instalo y lo activo.
+
+---------------------------------------------------------------------------
+AQUÍ VA LA FICHA DE SU EQUIPO
+(Borra esta línea y pega abajo las casillas 5 y 6 de la Ficha del Agente que
+llenó tu equipo. Si pegas una ficha genérica, obtendrás un agente genérico.)
+---------------------------------------------------------------------------
