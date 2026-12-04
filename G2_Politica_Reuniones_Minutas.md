@@ -3,13 +3,13 @@
 
 # Política de Reuniones y Minutas
 
-Mallplaza Egaña · Documento maestro N° 2 del repositorio
+Parque del Sendero · Documento maestro N° 2 del repositorio
 
 *Documento ficticio con fines exclusivamente formativos. Programa Liderazgo y Gestión Estratégica con IA. Los nombres, cifras y hechos no corresponden a procesos reales.*
 
 ## 1. Alcance
 
-Esta política regula la convocatoria, conducción y documentación de las reuniones de gestión de Mallplaza Egaña, incluyendo el Comité de Operaciones, y es vinculante para todo el personal que participe en ellas.
+Esta política regula la convocatoria, conducción y documentación de las reuniones de gestión de Parque del Sendero Ñuñoa, incluyendo el Comité de Operaciones, y es vinculante para todo el personal que participe en ellas.
 
 ## 2. Convocatoria y conducción
 
