@@ -3,7 +3,7 @@
 
 # Formato Estándar de Minuta
 
-Comité de Operaciones · Mallplaza Egaña · Documento maestro N° 1 del repositorio
+Comité de Operaciones · Parque del Sendero Ñuñoa · Documento maestro N° 1 del repositorio
 
 *Documento ficticio con fines exclusivamente formativos. Programa Liderazgo y Gestión Estratégica con IA. Los nombres, cifras y hechos no corresponden a procesos reales.*
 
@@ -13,8 +13,8 @@ Este documento define el formato único y obligatorio de las minutas del Comité
 
 ## 2. Encabezado obligatorio
 
-- Nombre de la instancia: Comité de Operaciones · Mallplaza Egaña.
-
+- Nombre de la instancia: Comité de Operaciones · Parque del Sendero Ñuñoa
+-  
 - Fecha y hora de inicio y término de la reunión.
 
 - Asistentes con nombre completo y cargo (el cargo se indica la primera vez que la persona aparece en el documento).
