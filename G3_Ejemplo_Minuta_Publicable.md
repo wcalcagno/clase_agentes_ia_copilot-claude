@@ -7,7 +7,7 @@ Comité de Operaciones, sesión del 9 de junio de 2026 · Documento maestro N° 
 
 *Documento ficticio con fines exclusivamente formativos. Programa Liderazgo y Gestión Estratégica con IA. Los nombres, cifras y hechos no corresponden a procesos reales.*
 
-**Comité de Operaciones · Mallplaza Egaña**
+**Comité de Operaciones · Parque del Sendero Ñuñoa**
 
 Fecha: martes 9 de junio de 2026 · 09:00 a 09:55 h
 
